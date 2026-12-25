@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- connect-src 'none': Die Seite kann nichts senden, auch keinen Ton. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cockpit">
+<meta name="robots" content="noindex">
+<title>Stunden-Cockpit</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="flaeche" aria-label="Freifläche"></main>
+<nav id="leiste" aria-label="Bausteine"></nav>
+<button id="auf" class="rund" hidden></button>
+<div id="meldung" role="status" hidden><span></span><button type="button">Rückgängig</button></div>
+<div id="ansage" class="nur-ohr" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<noscript>JavaScript ist nötig.</noscript>
+<script src="daten.js"></script>
+<script src="pegel.js"></script>
+<script src="stift.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
